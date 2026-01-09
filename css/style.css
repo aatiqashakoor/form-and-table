@@ -1,0 +1,22 @@
+body{
+    background-color: beige;
+}
+form{
+    justify-content: center;
+    text-align: center;
+}
+table{
+    justify-content: center;
+    text-align: center;
+    place-items: center;
+    margin: auto;
+}
+table,th,td{
+    border:1px solid black;
+    border-radius: 2px solid rgb(202, 87, 87);
+    height: 50px;
+    width: 400px;
+}
+h2, h3{
+    text-align: center;
+}
